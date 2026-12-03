@@ -44,7 +44,7 @@ fastapi-chart-api/
 ### 1. Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Bomnorng2025/ITE-fastapi-chart-api.git
 cd fastapi-chart-api
 ```
 
